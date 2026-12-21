@@ -1,0 +1,23 @@
+dotenv
+langchain-google-genai # gemini-3.8-flash For Google
+
+langchain-core
+langchain-ollama  # qwen2.5:3b Direct Downloaded in device no API Transfer
+langchain-core
+langchain
+langchain-classic # Only for Structured Output Parser
+
+langchain-groq  ## Different LLM models  ## openai/gpt-oss-120b
+langchain-mistralai  ## ministral-8b-latest  or ministral-3b-2512
+
+langchain-community  ## For Document Loaders specifically
+
+# PDF Loading Dependency
+pypdf
+
+# DOCX Loading Dependency
+docx2txt
+
+# WebBaseLoader Dependencies
+beautifulsoup4
+requests
